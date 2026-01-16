@@ -1,0 +1,46 @@
+              <!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Course Qualification Checker</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body { font-family: Arial, sans-serif; background: #f4f6f8; margin: 0; padding: 0; }
+    .container { max-width: 900px; margin: auto; padding: 20px; }
+    h1, h2 { text-align: center; }
+    .card { background: #fff; padding: 20px; margin-bottom: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+    label { display: block; margin-top: 10px; }
+    input, select, button { width: 100%; padding: 10px; margin-top: 5px; }
+    button { background: #2563eb; color: white; border: none; border-radius: 5px; cursor: pointer; }
+    button:hover { background: #1e40af; }
+    .results { background: #eef2ff; padding: 15px; border-radius: 6px; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Course Qualification & Cluster Points Checker</h1><div class="card">
+  <h2>Enter Your Grades</h2>
+  <label>Mathematics</label>
+  <select id="math"><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select>
+
+  <label>English</label>
+  <select id="english"><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select>
+
+  <label>Subject 1</label>
+  <select id="sub1"><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select>
+
+  <label>Subject 2</label>
+  <select id="sub2"><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option></select>
+
+  <button onclick="calculate()">Calculate Cluster Points</button>
+</div>
+
+<div id="output" class="card hidden">
+  <h2>Your Results</h2>
+  <div class="results" id="results"></div>
+</div>
+
+<div id="payment" class="card hidden">
+  <h2>Payment Required</h2>
+  <p>To view full qualified courses list, please pay via M-Pesa.</p>
+  <p><strong>Pay to:</strong
